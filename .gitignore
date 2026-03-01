@@ -1,4 +1,5 @@
 build/
+*.exe
 .idea/
 *.user
 CMakeCache.txt
