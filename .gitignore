@@ -1,5 +1,7 @@
 build/
 *.exe
+*.txt.bak
+out.txt
 .idea/
 *.user
 CMakeCache.txt
